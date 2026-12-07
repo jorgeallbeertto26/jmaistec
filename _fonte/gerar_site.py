@@ -100,12 +100,14 @@ SERVICOS = [
         "faq": [
             ("O site fica bom no celular?", "Sim. Os projetos são responsivos, ou seja, se adaptam a celulares, tablets e computadores, com atenção especial à experiência mobile."),
             ("O site já sai otimizado para o Google?", "Os projetos incluem SEO técnico: títulos e descrições por página, estrutura de cabeçalhos, dados estruturados, sitemap e bom desempenho de carregamento. O posicionamento nos resultados depende também de conteúdo e tempo."),
-            ("Dá para ver exemplos de projetos?", "Sim. Na página de portfólio estão as marcas e iniciativas relacionadas à experiência da J+ TEC, como a Drogaria Show Popular e a Dani JM – Festas com Amor."),
+            ("Dá para ver exemplos de projetos?", "Sim. Na página de portfólio estão as marcas e iniciativas relacionadas à experiência da J+ TEC, como a X-Tron Nova Iguaçu, a Drogaria Show Popular e a Dani JM – Festas com Amor."),
         ],
     },
 ]
 
 PROJETOS = [
+    {"nome": "X-Tron Nova Iguaçu", "tag": "Motos elétricas", "url": "https://xtronmotoeletrica.com.br/", "img": "/assets/projetos/xtron-site.jpg", "w": 1140, "h": 641, "tipo": "foto",
+     "txt": "Site e catálogo de motos elétricas da X-Tron, em Nova Iguaçu (RJ), com fotos e preços, pedido pelo WhatsApp e painel administrativo para a equipe atualizar os modelos sozinha."},
     {"nome": "Drone Vision", "tag": "Imagens aéreas", "url": "https://dronevision.com.br/", "img": "/assets/projetos/drone-vision-logo.png", "w": 822, "h": 673, "tipo": "logo",
      "txt": "Projetos com drones e soluções de imagem aérea para o Rio de Janeiro e região, unindo tecnologia, planejamento e produção visual."},
     {"nome": "Maker Drone", "tag": "Tecnologia de drones", "url": "https://makerdrone.com.br/", "img": "/assets/projetos/maker-drone.jpg", "w": 1400, "h": 963, "tipo": "foto",
@@ -493,7 +495,7 @@ def pagina_portfolio():
         {"@type": "ListItem", "position": i + 1, "name": p["nome"], "url": p["url"]} for i, p in enumerate(PROJETOS)]}
     projetos = "".join(card_projeto(p, i) for i, p in enumerate(PROJETOS))
     html = head("Portfólio | Projetos e iniciativas | J+ TEC Tecnologia",
-                "Conheça projetos e iniciativas relacionados à experiência da J+ TEC Tecnologia: Drone Vision, Maker Drone, Drogaria Show Popular e Dani JM – Festas com Amor.",
+                "Conheça projetos e iniciativas relacionados à experiência da J+ TEC Tecnologia: X-Tron Nova Iguaçu, Drone Vision, Maker Drone, Drogaria Show Popular e Dani JM – Festas com Amor.",
                 path, [ORG, breadcrumbs_ld(trail), lista]) + header(path) + f"""
 <main id="conteudo">
 {page_hero(trail, "Portfólio", "Projetos e iniciativas que demonstram nossa versatilidade em tecnologia, soluções digitais e produção de conteúdo aéreo.")}
